@@ -1,0 +1,7 @@
+interface:
+  display_name: "Avito"
+  short_description: "Avito account and keyword optimization"
+  default_prompt: "Use $avito to run the full Avito optimization process for my AI service listings: find stronger market wording, analyze my current ads and promotion options, and prepare better titles and descriptions for approval."
+
+policy:
+  allow_implicit_invocation: true
